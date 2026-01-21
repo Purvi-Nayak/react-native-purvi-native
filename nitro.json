@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["purvinative"],
+  "ios": {
+    "iosModuleName": "PurviNative"
+  },
+  "android": {
+    "androidNamespace": ["purvinative"],
+    "androidCxxLibName": "purvinative"
+  },
+  "autolinking": {
+    "PurviNative": {
+      "swift": "PurviNative",
+      "kotlin": "PurviNative"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
